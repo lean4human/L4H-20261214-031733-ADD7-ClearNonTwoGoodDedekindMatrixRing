@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-031733-ADD7-ClearNonTwoGoodDedekindMatrixRing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d45ead7ed9ea2bc42ab1719c5154bf11e5bc32a122e713326f4a3421c9b927a3",
+      "source": {
+        "revision": "a8c09982f87bcd83a1d95901fa50feeecd4aa56c",
+        "path": "README.md",
+        "sha256": "6f30d22042e7d7ed05471bd7d39550fe3ee61df8dfaf057b9844779198d17186",
+        "authors": [
+          "Oleh Romaniv"
+        ],
+        "locator": "Section Six, question two, printed page thirteen",
+        "prior_credit": "Oleh Romaniv posed the question in the first version of the preprint. Trureturing gave a negative answer by proving that a clear two-by-two matrix ring over a domain of finite character is two-good and applying this result to Dedekind domains."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a Dedekind domain $R$ with nontrivial ideal class group (such as $\\mathbb{Z}[\\sqrt{-5}]$) for which the full two-by-two matrix ring $M_2(R)$ is clear without being two-good?",
+          "title": "Clear two-by-two matrix rings that fail two-goodness over Dedekind domains with nontrivial class group",
+          "value": "The question asks whether a nontrivial ideal class group can permit a clear two-by-two matrix ring in which some matrix fails to decompose as a sum of two units."
+        },
+        "zh": {
+          "statement": "是否存在一个理想类群非平凡的戴德金整环 $R$（例如 $\\mathbb{Z}[\\sqrt{-5}]$），使得全体二阶矩阵构成的环 $M_2(R)$ 是清环却不是二良环？",
+          "title": "类群非平凡的戴德金整环上清而非二良的二阶矩阵环",
+          "value": "该问题考察非平凡的理想类群是否容许一个清的二阶矩阵环，其中某个矩阵无法分解为两个单位的和。"
+        }
+      }
+    }
+  }
 }
