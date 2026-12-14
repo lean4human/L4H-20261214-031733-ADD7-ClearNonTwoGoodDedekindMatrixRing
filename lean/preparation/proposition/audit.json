@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The ordinary carrier universe matches the fixed source claim. The nontrivial class-group conjunct excludes any field admitted by the Dedekind convention.",
+      "clause": "dedekind-existence",
+      "conclusion": "A positive answer must exhibit one coefficient ring satisfying each conjunct. The disproof eliminates the existential claim.",
+      "definitions": "The Mathlib Dedekind-domain predicate matches the commutative domain notion used by Romaniv. The chosen instances govern all the later matrix and class-group constructions.",
+      "dependencies": "Mathlib supplies the commutative ring and Dedekind-domain structures used by this binder.",
+      "hypotheses": "The Dedekind-domain instance is tied to the chosen commutative ring. The class-group and matrix conditions that follow concern that same ring.",
+      "nonvacuity": "The Dedekind-domain instance supplies a nonzero domain, so the existence question cannot be witnessed by the zero ring.",
+      "quantifiers": "The outer existential chooses a single coefficient carrier, commutative ring structure and Dedekind-domain instance for the entire question.",
+      "scope_and_credit": "This existential binder comes from the opening of Romaniv’s Section Six, question two. Trureturing gives the later negative answer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Trivial class groups are excluded. No class number, particular ideal class, or choice of quadratic integer ring is prescribed.",
+      "clause": "nontrivial-ideal-class-group",
+      "conclusion": "A valid witness must have a nontrivial ideal class group as well as the requested pair of matrix-ring properties.",
+      "definitions": "The ideal class group identifies invertible fractional ideals modulo principal fractional ideals. Nontriviality expresses the existence of distinct ideal classes.",
+      "dependencies": "Mathlib supplies the ideal class group of the chosen domain and the predicate that its underlying type is nontrivial.",
+      "hypotheses": "The selected common coefficient ring is a Dedekind domain. The parenthetical quadratic integer ring illustrates the nontrivial class-group hypothesis.",
+      "nonvacuity": "A singleton class group cannot satisfy the literal nontriviality condition. Romaniv gives an example to illustrate the domain hypothesis.",
+      "quantifiers": "The class-group condition is imposed on the existentially chosen domain and is independent of the later universally quantified matrices.",
+      "scope_and_credit": "Romaniv supplies the class-group restriction and its example. The pinned Trureturing disproof works without using that restriction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero matrix satisfies the sandwich identity with the identity unit. A unit summand satisfies it with its inverse.",
+      "clause": "unit-regular-summand",
+      "conclusion": "The summand equals its product with the witnessing unit in the middle and a second copy of the summand on the right.",
+      "definitions": "The equality has the chosen summand on both sides of the middle unit. The target uses matrix multiplication in that order.",
+      "dependencies": "The matrix ring multiplication and its unit predicate implement the operations in the page one definition.",
+      "hypotheses": "The summand and its witnessing unit belong to the same unital matrix ring over the chosen coefficient domain.",
+      "nonvacuity": "The explicit unit predicate constrains the middle witness, so an arbitrary witness of regularity is insufficient.",
+      "quantifiers": "For each chosen regular summand the definition requires the existence of a matrix unit that witnesses its unit-regularity.",
+      "scope_and_credit": "Romaniv recalls the standard unit-regularity definition on page one and uses clear rings in his Section Six question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero, singular matrices and units all occur in the universal quantifier over the full matrix ring.",
+      "clause": "matrix-ring-clearness",
+      "conclusion": "The whole matrix ring is clear because the requested sum exists for every two-by-two matrix.",
+      "definitions": "The target states a sum of a matrix unit and a unit-regular matrix. Reversing the summands relative to Romaniv’s page one definition uses commutativity of ring addition.",
+      "dependencies": "The prior unit-regularity clause supplies the meaning of the inner matrix witness in this decomposition.",
+      "hypotheses": "The matrix entries are taken over the same existentially bound Dedekind domain. The clause assumes no determinant or idempotent similarity condition on a matrix.",
+      "nonvacuity": "The matrix type contains the zero and identity matrices. The unit constraint and the sandwich witness make each decomposition substantive.",
+      "quantifiers": "For every matrix, there exist a unit and a unit-regular summand. The witnesses can depend on the matrix.",
+      "scope_and_credit": "The ring-wide requirement comes from Romaniv’s question and his page one definitions. Theorem Three dot Two is background under its stated similarity assumption.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Some matrices in a proposed witness ring may still split into two units. One failure would suffice for the final conjunct.",
+      "clause": "failure-of-ring-two-goodness",
+      "conclusion": "A witness to Romaniv’s existence question must have a clear full matrix ring with at least one matrix failing to split as a sum of two units.",
+      "definitions": "Page one and the frozen assumptions define two-goodness by a two-unit sum for every element. Both witnesses in the target must be units of the matrix ring.",
+      "dependencies": "The fixed disproof derives two-goodness from the clear-ring hypothesis using finite character of Dedekind domains and the matrix unit criterion.",
+      "hypotheses": "The universal predicate ranges over the same full matrix ring that the preceding conjunct requires to be clear.",
+      "nonvacuity": "The positive two-goodness predicate would supply two invertible summands for each matrix. The negation demands a failure of that property in the proposed ring.",
+      "quantifiers": "The negation governs the entire universal two-goodness predicate. Classically this is the existence of at least one matrix with no two-unit split.",
+      "scope_and_credit": "Romaniv asks this full ring-wide question in Section Six, question two. The pinned Trureturing result disproves the conjunction under the outer existential.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "71056c89d2148353fd779f4c3e88e24dff0e10acd3bbd9f6e09fd137f91fc442",
+  "repository": "lean4human/L4H-20261214-031733-ADD7-ClearNonTwoGoodDedekindMatrixRing",
+  "reviewer_operation": "site-review-7vzGIKBwtDboIGf8XGZavhX7h9D_O1wZOlrNHN3REY4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen question and definitions recover every part of Romaniv’s Section Six, question two. A single existential witness must be a Dedekind domain with a nontrivial ideal class group whose full two-by-two matrix ring is clear and fails to be two-good. Each decomposition is quantified over that same ring with the units and sandwich identity defined on page one. The example illustrates the coefficient-domain hypothesis. Romaniv’s question has one existential proposition and the registered independent questions have distinct scopes.",
+  "source_digest": "6f30d22042e7d7ed05471bd7d39550fe3ee61df8dfaf057b9844779198d17186",
+  "target_id": "proposition"
+}
